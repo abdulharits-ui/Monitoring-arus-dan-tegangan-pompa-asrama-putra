@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Monitoring Pompa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📊 Dashboard Monitoring Pompa</h1>
+    <p>Monitoring Arus & Tegangan Pompa (ThingSpeak)</p>
+  </header>
+
+  <!-- GRAFIK -->
+  <main class="chart-container">
+    <div class="card">
+      <h3>Arus Pompa (A)</h3>
+      <iframe id="arus"
+        src="https://thingspeak.com/channels/3221854/charts/1?results=60&type=line"
+        frameborder="0">
+      </iframe>
+    </div>
+
+    <div class="card">
+      <h3>Tegangan Pompa (V)</h3>
+      <iframe id="tegangan"
+        src="https://thingspeak.com/channels/3221854/charts/2?results=60&type=line"
+        frameborder="0">
+      </iframe>
+    </div>
+  </main>
+
+  <!-- KONTROL -->
+  <div class="control">
+    <label>Jumlah Data:</label>
+    <select onchange="ubahData(this.value)">
+      <option value="30">30</option>
+      <option value="60" selected>60</option>
+      <option value="120">120</option>
+      <option value="200">200</option>
+    </select>
+  </div>
+
+  <!-- TABEL -->
+  <section class="table-section">
+    <h3>📋 Data Arus & Tegangan Pompa</h3>
+
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Waktu</th>
+          <th>Arus (A)</th>
+          <th>Tegangan (V)</th>
+          <th>Daya (W)</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- otomatis -->
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p>© Monitoring Pompa | ESP32 + ThingSpeak</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

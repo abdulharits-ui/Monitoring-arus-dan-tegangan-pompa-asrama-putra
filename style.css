@@ -1,0 +1,99 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+}
+
+/* HEADER */
+header {
+  background: #1976d2;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* GRAFIK */
+.chart-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  width: 480px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+iframe {
+  width: 100%;
+  height: 280px;
+}
+
+/* KONTROL */
+.control {
+  text-align: center;
+  margin: 15px;
+  font-size: 16px;
+}
+
+/* TABEL */
+.table-section {
+  margin: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: #1976d2;
+  color: white;
+}
+
+table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* ===== STATUS ===== */
+.aman {
+  background-color: #c8e6c9;
+  color: #256029;
+  font-weight: bold;
+}
+
+.bahaya {
+  background-color: #ffcdd2;
+  color: #b71c1c;
+  font-weight: bold;
+  animation: blink 1s infinite;
+}
+
+/* BLINK BAHAYA */
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #555;
+}
